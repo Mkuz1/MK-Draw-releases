@@ -1,0 +1,93 @@
+{
+ "common": {
+  "storeId": "9NDF4V7MQJPR",
+  "identity": "MKOUSSA.MKDraw",
+  "category": "Productivity",
+  "secondaryCategory": "Photo & video",
+  "usesPersonalInfo": false,
+  "website": "https://mkdraw.pages.dev",
+  "copyright": "© 2026 MK Apps",
+  "developedBy": "MK Apps",
+  "note": "Fully offline notebook app. No account, no network use. Pen input via Windows Ink pointer events; also works with mouse and touch."
+ },
+ "locales": {
+  "en-us": {
+   "title": "MK Draw",
+   "shortDescription": "Notebooks for ink, sketches and ideas: fountain pen, brush, watercolor and more, on lined, grid or dotted paper. Offline, no account, no ads.",
+   "description": "MK Draw gives you a shelf of beautiful notebooks for everything you write and draw, with pens that feel like the real thing.\n\nTOOLS THAT FEEL REAL\nBallpoint, fountain pen, felt tip, pencil, crayon, brush, watercolor, highlighter and airbrush, plus an eraser, a stroke eraser, a lasso and text boxes. Ink follows your pen's pressure through Windows Ink, and the eraser button on your pen just works.\n\nPAPER FOR EVERY IDEA\nBlank, lined, grid, dotted, music and Cornell paper in six colours, including dark paper for night sketches. Change one page or the whole notebook.\n\nA SHELF OF NOTEBOOKS\nCloth covers in twelve colours, as many pages as you like, page thumbnails, duplicate and reorder pages, add pictures.\n\nSELECT, MOVE, RECOLOR\nDraw a lasso around anything to move it, delete it or give it a new colour. Undo and redo everything.\n\nSHARE AND BACK UP\nExport a page as a PNG picture or a whole notebook as a PDF. Back up every notebook in one file, and restore it on Windows, Android or iPhone.\n\nPRIVATE BY DESIGN\nEverything stays on your PC. No account, no ads, no tracking.",
+   "features": [
+    "Fountain pen, brush, watercolor, crayon, airbrush and more",
+    "Pen pressure and the pen's eraser button (Windows Ink)",
+    "Blank, lined, grid, dotted, music and Cornell paper",
+    "Six paper colours, including dark paper",
+    "Notebooks with cloth covers and unlimited pages",
+    "Lasso to move, delete or recolor",
+    "Text boxes and pictures on any page",
+    "Export pages as PNG and notebooks as PDF",
+    "Backups that open on Android and iPhone too",
+    "Offline: no account, ads or tracking"
+   ],
+   "keywords": [
+    "drawing",
+    "notebook",
+    "sketch",
+    "handwriting",
+    "notes",
+    "pen",
+    "watercolor"
+   ]
+  },
+  "ar-sa": {
+   "title": "MK Draw",
+   "shortDescription": "دفاتر للحبر والرسم والأفكار: قلم حبر وفرشاة وألوان مائية والمزيد، على ورق مسطّر أو مربعات أو نقاط. بلا إنترنت ولا حساب ولا إعلانات.",
+   "description": "يمنحك MK Draw رفًّا من الدفاتر الجميلة لكل ما تكتبه وترسمه، بأقلام تشبه الحقيقية.\n\nأدوات تشبه الحقيقية\nقلم جاف وقلم حبر وقلم لبّاد وقلم رصاص وطباشير شمعية وفرشاة وألوان مائية وقلم تمييز وبخاخ، إضافة إلى الممحاة وممحاة الخطوط والتحديد الحر ومربعات النص. يتجاوب الحبر مع ضغط القلم عبر Windows Ink، ويعمل زر الممحاة في القلم مباشرة.\n\nورق لكل فكرة\nورق سادة ومسطّر ومربعات ونقاط ونوتة موسيقية وكورنيل بستة ألوان، منها ورق داكن للرسم الليلي.\n\nرف من الدفاتر\nأغلفة قماشية باثني عشر لونًا وصفحات بلا حدود ومصغرات للصفحات ونسخ الصفحات وإضافة الصور.\n\nحدّد وحرّك ولوّن\nارسم حدًّا حول أي شيء لتحريكه أو حذفه أو تغيير لونه، مع التراجع والإعادة.\n\nالمشاركة والنسخ الاحتياطي\nصدّر الصفحة صورة PNG أو الدفتر كاملًا PDF، واحفظ كل دفاترك في ملف واحد تستعيده على ويندوز أو أندرويد أو آيفون.\n\nالخصوصية أولًا\nكل شيء يبقى على جهازك. بلا حساب ولا إعلانات ولا تتبّع.",
+   "features": [
+    "قلم حبر وفرشاة وألوان مائية وطباشير وبخاخ والمزيد",
+    "ضغط القلم وزر الممحاة (Windows Ink)",
+    "ورق سادة ومسطّر ومربعات ونقاط وموسيقى وكورنيل",
+    "ستة ألوان للورق منها الداكن",
+    "دفاتر بأغلفة قماشية وصفحات بلا حدود",
+    "تحديد حر للتحريك والحذف وتغيير اللون",
+    "مربعات نص وصور في أي صفحة",
+    "تصدير الصفحات PNG والدفاتر PDF",
+    "نسخ احتياطية تفتح على أندرويد وآيفون",
+    "بلا إنترنت ولا حساب ولا إعلانات"
+   ],
+   "keywords": [
+    "رسم",
+    "دفتر",
+    "رسم حر",
+    "كتابة بخط اليد",
+    "ملاحظات",
+    "قلم",
+    "ألوان مائية"
+   ]
+  },
+  "fr-fr": {
+   "title": "MK Draw",
+   "shortDescription": "Des carnets pour l'encre, les croquis et les idées : plume, pinceau, aquarelle et plus, sur papier ligné, quadrillé ou pointillé. Hors ligne, sans compte ni pub.",
+   "description": "MK Draw vous offre une étagère de beaux carnets pour tout ce que vous écrivez et dessinez, avec des outils qui ressemblent aux vrais.\n\nDES OUTILS RÉALISTES\nStylo bille, plume, feutre, crayon, craie grasse, pinceau, aquarelle, surligneur et aérographe, plus gomme, gomme de traits, lasso et zones de texte. L'encre suit la pression du stylet via Windows Ink, et la gomme du stylet fonctionne directement.\n\nLE PAPIER POUR CHAQUE IDÉE\nPapier uni, ligné, quadrillé, pointillé, musique et Cornell, en six couleurs dont un papier sombre pour les croquis de nuit.\n\nUNE ÉTAGÈRE DE CARNETS\nCouvertures en toile de douze couleurs, pages à volonté, miniatures, duplication de pages, images.\n\nSÉLECTIONNER, DÉPLACER, RECOLORER\nEntourez n'importe quoi pour le déplacer, le supprimer ou changer sa couleur. Annuler et rétablir partout.\n\nPARTAGE ET SAUVEGARDE\nExportez une page en PNG ou un carnet entier en PDF. Sauvegardez tous vos carnets dans un seul fichier, à restaurer sur Windows, Android ou iPhone.\n\nPRIVÉ PAR CONCEPTION\nTout reste sur votre PC. Sans compte, sans pub, sans pistage.",
+   "features": [
+    "Plume, pinceau, aquarelle, craie grasse, aérographe et plus",
+    "Pression du stylet et gomme du stylet (Windows Ink)",
+    "Papier uni, ligné, quadrillé, pointillé, musique et Cornell",
+    "Six couleurs de papier, dont le sombre",
+    "Carnets avec couvertures en toile, pages illimitées",
+    "Lasso pour déplacer, supprimer ou recolorer",
+    "Zones de texte et images sur chaque page",
+    "Export des pages en PNG et des carnets en PDF",
+    "Sauvegardes lisibles sur Android et iPhone",
+    "Hors ligne : sans compte, pub ni pistage"
+   ],
+   "keywords": [
+    "dessin",
+    "carnet",
+    "croquis",
+    "écriture manuscrite",
+    "notes",
+    "stylet",
+    "aquarelle"
+   ]
+  }
+ }
+}
